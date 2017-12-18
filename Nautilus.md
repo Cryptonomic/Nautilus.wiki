@@ -8,7 +8,7 @@ We have launched a Nautilus deployment of a set of Tezos alphanet nodes for the 
 
 The deployment supports load balancing over our nodes as well as rate limiting. Any sufficiently motivated attacker should be able to DDoS the nodes so we ask people to refrain from attacking the network until we hit our beta stage. At the moment, we support twenty RPC calls per second. 
 
-We expect a fair amount of turbulence as both our infrastructure and the Tezos codebase are under active development. If you find yourself using Nautilus substantially and encounter issue, please join the our Riot channel by contacting us.
+We expect a fair amount of turbulence as both our infrastructure and the Tezos codebase are under active development. If you find yourself using Nautilus substantially and encounter issues, please join the our Riot channel by contacting us on Riot or over email at api@cryptonomic.tech.
 
 Coming soon
 - HTTPS support
