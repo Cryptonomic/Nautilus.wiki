@@ -1,10 +1,8 @@
-# Nautilus
-
 Nautilus provides a set of resilient and globally-distributed blockchain deployments.
 
 We will soon provide full stack deployments of Tezos and other platforms on demand.
 
-## Tezos Alpha
+# Tezos Alpha
 
 We have launched a Nautilus deployment of a set of Tezos alphanet nodes for the community's use. Our intention is to provide stable, monitored nodes to foster active development as Tezos gets closer to being live. The address for our alphanet interface is http://nautilus.cryptonomic.tech:8732/tezos/alphanet/. 
 
