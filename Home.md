@@ -6,7 +6,7 @@ We will soon provide full stack deployments of Tezos and other platforms on dema
 
 ## Tezos Alpha
 
-We have launched a Nautilus deployment of a set of Tezos alphanet nodes for the community's use. Our intention is to provide stable, monitored nodes to foster active development as Tezos gets closer to being live. The standard Tezos alphanet RPC interface is deployed at http://nautilus.cryptonomic.tech:8732/tezos/alphanet/. 
+We have launched a Nautilus deployment of a set of Tezos zeronet nodes for the community's use. Our intention is to provide stable, monitored nodes to foster active development as Tezos gets closer to being live. The standard Tezos zeronet RPC interface is deployed at http://nautilus.cryptonomic.tech:8732/tezos/zeronet/. 
 
 The deployment supports load balancing over our nodes as well as rate limiting. Any sufficiently motivated attacker should be able to DDoS the nodes so we ask people to refrain from attacking the network until we hit our beta stage. At the moment, we support twenty RPC calls per second. 
 
